@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دكان — كتالوج منتجات وطلب على واتساب</title>
+<meta name="description" content="كتالوج منتجات لمحل صغير: أقسام وبحث وسلة، والطلب يتبعت على واتساب برسالة جاهزة. بدون سيرفر وبدون اشتراك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand"><div class="logo" id="shopLogo">د</div><div><strong id="shopName">دكان</strong><small id="shopTag">كل احتياجات البيت</small></div></div>
+    <div class="top-actions">
+      <input type="search" id="search" class="search" placeholder="ابحث عن منتج">
+      <button class="ghost" id="printMenu">قائمة الأسعار</button>
+      <button class="cart-btn" id="cartBtn">السلة <span id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="cats wrap" id="cats"></nav>
+
+<main class="wrap">
+  <div class="hero" id="hero">
+    <div>
+      <h1 id="heroTitle">اطلب من البيت</h1>
+      <p id="heroText">اختار اللي تحبه، ابعت السلة على واتساب، وإحنا نجهزه ونكلمك للتأكيد.</p>
+    </div>
+    <div class="hero-badge" id="heroBadge">توصيل 48 ساعة</div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>مفيش منتجات بالبحث ده.</p>
+</main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h2>سلة الطلب</h2><button class="x" id="drawerClose">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="sumrow"><span>المنتجات</span><strong id="cartSub">0</strong></div>
+    <div class="sumrow"><span>التوصيل</span><strong id="cartShip">0</strong></div>
+    <div class="total"><span>الإجمالي</span><strong id="cartTotal">0</strong></div>
+    <label class="field"><span>اسمك</span><input id="custName" class="input" placeholder="الاسم"></label>
+    <label class="field"><span>العنوان أو ملاحظة</span><input id="custNote" class="input" placeholder="الحي، الشارع، أو أي ملاحظة"></label>
+    <button class="send" id="sendOrder">إرسال الطلب على واتساب</button>
+    <p class="hint" id="sendHint"></p>
+  </div>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+<div id="printRoot"></div>
+<script src="app.js"></script>
+</body>
+</html>
