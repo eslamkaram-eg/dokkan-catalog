@@ -2,7 +2,7 @@
 
 A catalogue and ordering page for a small shop. The customer browses, fills a cart, and the order leaves as a ready-written WhatsApp message to the shop's number. No server, no cart database, no commission.
 
-**Live demo:** https://jamesronaldo4711-pixel.github.io/dokkan-catalog/
+**Live demo:** https://eslamkaram-eg.github.io/dokkan-catalog/
 
 ## What it does
 
